@@ -1,0 +1,129 @@
+/* PetHub E-commerce Website Style */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ff9900 !important;
+}
+.navbar-brand {
+  font-weight: bold;
+  font-size: 40px;
+  /* color: #000000; */
+}
+.nav-link {
+  color: #fff;
+  margin-right: 8px;
+}
+.nav-link:hover {
+  color: #000000 ;
+}
+.nav-link:active{
+    color: #ffffff;
+}
+
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #fff7e6, #ffe9d6);
+  text-align: center;
+  padding: 80px 20px;
+}
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+.hero .btn {
+  background-color: #ffc107;
+  border: none;
+  color: #000;
+}
+.hero .btn:hover {
+  background-color: #e0a800;
+}
+
+/* Section Headings */
+h2 {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
+.card-title {
+  font-weight: bold;
+  color: #333;
+}
+.card-text {
+  color: #666;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #ffc107;
+  border: none;
+  color: #000;
+}
+.btn-primary:hover {
+  background-color: #e0a800;
+  color: #000;
+}
+
+/* Footer */
+footer {
+  background-color: #343a40;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
+footer p {
+  margin: 0;
+}
+
+/* Contact Form */
+form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.form-label {
+  font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero {
+    padding: 60px 15px;
+  }
+  .card img {
+    height: 180px;
+  }
+}
